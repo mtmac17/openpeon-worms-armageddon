@@ -1,0 +1,74 @@
+{
+  "name": "Worms Armageddon",
+  "version": "1.0.0",
+  "author": "Mina Tawadrous",
+  "description": "Classic voice samples from Worms Armageddon featuring the iconic British worm taunts and exclamations",
+  "license": "MIT",
+  "language": "en",
+  "sounds": {
+    "session.start": [
+      {
+        "file": "sounds/greeting-hello.wav",
+        "label": "Hello"
+      },
+      {
+        "file": "sounds/greeting-comeonthen.wav",
+        "label": "Come On Then"
+      },
+      {
+        "file": "sounds/greeting-laugh.wav",
+        "label": "Laugh"
+      }
+    ],
+    "task.complete": [
+      {
+        "file": "sounds/done-excellent.wav",
+        "label": "Excellent"
+      },
+      {
+        "file": "sounds/done-brilliant.wav",
+        "label": "Brilliant"
+      },
+      {
+        "file": "sounds/done-amazing.wav",
+        "label": "Amazing"
+      },
+      {
+        "file": "sounds/done-flawless.wav",
+        "label": "Flawless"
+      }
+    ],
+    "task.error": [
+      {
+        "file": "sounds/error-ohdear.wav",
+        "label": "Oh Dear"
+      },
+      {
+        "file": "sounds/error-bummer.wav",
+        "label": "Bummer"
+      },
+      {
+        "file": "sounds/error-nooo.wav",
+        "label": "Nooo"
+      },
+      {
+        "file": "sounds/error-missed.wav",
+        "label": "Missed"
+      }
+    ],
+    "input.required": [
+      {
+        "file": "sounds/attention-hurry.wav",
+        "label": "Hurry"
+      },
+      {
+        "file": "sounds/attention-incoming.wav",
+        "label": "Incoming"
+      },
+      {
+        "file": "sounds/attention-illgetyou.wav",
+        "label": "I'll Get You"
+      }
+    ]
+  }
+}
